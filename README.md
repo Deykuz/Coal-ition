@@ -19,8 +19,8 @@ All model results (Tables III and IV) and all figures in the paper come from one
 1. File → Open notebook → GitHub, and open `03_model/Coal-ition_Model_Final.ipynb` from this repository.
 2. Insert a cell at the top and run it, so that the data files are next to the notebook:
    ```
-   !git clone https://github.com/Deykuz/coalition.git
-   %cd coalition/03_model
+   !git clone https://github.com/Deykuz/Coal-ition.git
+   %cd Coal-ition/03_model
    ```
 3. Runtime → Run all (the clone cell must stay first).
 
